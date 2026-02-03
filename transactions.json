@@ -1,0 +1,9 @@
+[
+  { "id": 1, "card": "1234-5678", "amount": 45.00, "email": "juan@gmail.com", "hour": 10 },
+  { "id": 2, "card": "8888-9999", "amount": 12000.00, "email": "richguy@company.com", "hour": 11 },
+  { "id": 3, "card": "1111-2222", "amount": 20.00, "email": "hacker@scam-domain.xyz", "hour": 12 },
+  { "id": 4, "card": "5555-6666", "amount": 15.00, "email": "maria@hotmail.com", "hour": 13 },
+  { "id": 5, "card": "1234-5678", "amount": 50.00, "email": "juan@gmail.com", "hour": 13 },
+  { "id": 6, "card": "1234-5678", "amount": 100.00, "email": "juan@gmail.com", "hour": 13 },
+  { "id": 7, "card": "1234-5678", "amount": 200.00, "email": "juan@gmail.com", "hour": 13 }
+]
